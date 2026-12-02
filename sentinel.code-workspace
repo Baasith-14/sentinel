@@ -1,0 +1,19 @@
+{
+  "folders": [
+    {
+      "name": "SENTINEL (Root)",
+      "path": "."
+    },
+    {
+      "name": "Backend (FastAPI)",
+      "path": "backend"
+    },
+    {
+      "name": "Frontend (React + Vite)",
+      "path": "frontend"
+    }
+  ],
+  "settings": {
+    "python.defaultInterpreterPath": "${workspaceFolder:SENTINEL (Root)}/backend/.venv/Scripts/python.exe"
+  }
+}
